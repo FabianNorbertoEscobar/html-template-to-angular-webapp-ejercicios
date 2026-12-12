@@ -1,137 +1,137 @@
 {
-	"prod-1":{
-		"producto": "Diferentes papeles",
+  "prod-1": {
+    "producto": "Diferentes papeles",
     "categoria": "papeleria",
     "subtitulo1": "El papel perfecto",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Conjunto de papelería corporativa en distintos formatos (A4, A5, A6) y tarjetas, presentado como mockup de identidad de marca. Ideal para mostrar cómo se ve un branding completo sobre papel.",
     "subtitulo2": "Limpio de principio a fin",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-2":{
-		"producto": "iPad Cover",
+    "desc2": "Composición sobria en tonos claros, con líneas simples y mucho espacio en blanco, pensada para resaltar logotipos y tipografías.",
+    "resumen": "Mockup de papelería corporativa: hojas en varios formatos y tarjetas."
+  },
+  "prod-2": {
+    "producto": "iPad Cover",
     "categoria": "accesorios",
     "subtitulo1": "El mejor cover que hay",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Funda plegable roja para iPad que sirve de soporte y protege la pantalla. Un accesorio simple, con un color que no pasa desapercibido.",
     "subtitulo2": "Lo necesitas!",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-3":{
-		"producto": "Libro con muchas letras",
+    "desc2": "Se muestra con la tablet apoyada y la pantalla encendida, para apreciar el contraste entre el rojo de la funda y el blanco del dispositivo.",
+    "resumen": "Presentación de una funda roja para iPad."
+  },
+  "prod-3": {
+    "producto": "Libro con muchas letras",
     "categoria": "libros",
     "subtitulo1": "Ahora con más letras",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Mockup de libro abierto con diseño editorial: títulos, bloques de texto e imágenes distribuidos en doble página. Sirve para presentar maquetaciones de libros y revistas.",
     "subtitulo2": "Para morir con tantas letras",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-4":{
-		"producto": "Café caliente",
+    "desc2": "Las páginas se ven desde arriba, con sombras suaves que dan volumen al papel y destacan la composición tipográfica.",
+    "resumen": "Libro abierto con diseño editorial en doble página."
+  },
+  "prod-4": {
+    "producto": "Café caliente",
     "categoria": "comida",
     "subtitulo1": "El peor café del mundo!",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Taza blanca con logotipo rodeada de granos de café tostado, sobre una mesa de madera. Una escena cálida pensada para cafeterías y marcas de bebidas.",
     "subtitulo2": "Pero aún así, lo amarás!",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-5":{
-		"producto": "Tarjetas de Presentación",
+    "desc2": "La textura de los granos y la madera oscura contrasta con la taza blanca, que concentra la atención en la marca.",
+    "resumen": "Taza con logo entre granos de café sobre madera."
+  },
+  "prod-5": {
+    "producto": "Tarjetas de Presentación",
     "categoria": "papeleria",
     "subtitulo1": "Todos necesitan esto",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Tarjetas personales de doble cara con un diseño minimalista, mostradas en perspectiva. La tarjeta de presentación sigue siendo la primera impresión de cualquier profesional.",
     "subtitulo2": "Con el papel de más alta calidad",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-6":{
-		"producto": "Camisetas con diseños",
+    "desc2": "Una cara en blanco con tipografía discreta y otra en tonos oscuros con imagen, para ver el diseño por ambos lados.",
+    "resumen": "Tarjetas personales minimalistas, frente y dorso."
+  },
+  "prod-6": {
+    "producto": "Camisetas con diseños",
     "categoria": "ropa",
     "subtitulo1": "Todos necesitan ropa",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Remera lila con espacio para estampar un texto o ilustración, usada por una modelo. Pensada para probar diseños de merchandising antes de producirlos.",
     "subtitulo2": "Compra esta!",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-7":{
-		"producto": "Lapiceros",
+    "desc2": "La pose señalando la prenda dirige la mirada al área de estampado, que puede personalizarse con cualquier diseño.",
+    "resumen": "Remera lila personalizable con modelo."
+  },
+  "prod-7": {
+    "producto": "Lapiceros",
     "categoria": "accesorios",
     "subtitulo1": "Estan corrientes, pero funcionan",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Cinco bolígrafos blancos con un patrón de cuadros en blanco y negro, dispuestos en diagonal. Un clásico del merchandising corporativo.",
     "subtitulo2": "5 por 5 dólares!",
-    "desc2": "Si compras los 5, te dejamos el sexto por el increíble precio de 1 Dólar!",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-8":{
-		"producto": "Pedazos de madera",
+    "desc2": "El fondo blanco y la repetición del mismo objeto crean un ritmo visual limpio, ideal para mostrar variantes de marca.",
+    "resumen": "Cinco bolígrafos blancos con patrón de cuadros."
+  },
+  "prod-8": {
+    "producto": "Pedazos de madera",
     "categoria": "madera",
     "subtitulo1": "Por que hay muchos arboles",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Logotipo grabado en relieve sobre una superficie de madera clara. El efecto de grabado en bajorrelieve aporta un acabado artesanal.",
     "subtitulo2": "Aquí los cortamos para ti.",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-9":{
-		"producto": "Bolsas",
+    "desc2": "Las vetas de la madera se ven con detalle y el sello circular queda como protagonista de la imagen.",
+    "resumen": "Logo grabado sobre madera."
+  },
+  "prod-9": {
+    "producto": "Bolsas",
     "categoria": "accesorios",
     "subtitulo1": "Bolsas con diseños",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Dos bolsas de compras con asas, una blanca y otra negra, con un diseño gráfico impreso. Un buen soporte para mostrar la marca en el punto de venta.",
     "subtitulo2": "No las compres si no te gustan",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-10":{
-		"producto": "Hojas con manchas",
+    "desc2": "El contraste entre ambos colores permite ver cómo funciona el mismo diseño sobre fondo claro y oscuro.",
+    "resumen": "Bolsas de compras blanca y negra con diseño impreso."
+  },
+  "prod-10": {
+    "producto": "Hojas con manchas",
     "categoria": "libros",
     "subtitulo1": "No se pueden remover las manchas",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Libro de tapa dura blanca con título en tipografía grande, apoyado sobre una mesa de madera oscura. Un mockup para presentar portadas.",
     "subtitulo2": "Unico en su tipo.",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-11":{
-		"producto": "Cajas para cosas",
+    "desc2": "La iluminación lateral y el fondo oscuro hacen resaltar la portada blanca y su tipografía.",
+    "resumen": "Libro de tapa dura sobre mesa de madera."
+  },
+  "prod-11": {
+    "producto": "Cajas para cosas",
     "categoria": "cajas",
     "subtitulo1": "Porque nunca tienes suficientes cajas",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Caja de cartón kraft para packaging con una etiqueta impresa en la tapa. Un formato práctico para envíos y productos artesanales.",
     "subtitulo2": "Para los amantes de las cajas",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-12":{
-		"producto": "Tarjetas de presentación Blancas y Negras",
+    "desc2": "El cartón natural sobre fondo gris neutro da un aspecto ecológico y sencillo al packaging.",
+    "resumen": "Caja de cartón kraft con etiqueta impresa."
+  },
+  "prod-12": {
+    "producto": "Tarjetas de presentación Blancas y Negras",
     "categoria": "papeleria",
     "subtitulo1": "Ahora más blancas y más negras",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Dos tarjetas, una blanca y otra negra, con un isotipo cobrizo y los datos de contacto. Se apoyan sobre una superficie de mármol.",
     "subtitulo2": "Las blancas son gratis si compras las negras",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-13":{
-		"producto": "Diseño de Apps",
+    "desc2": "La combinación de blanco, negro y cobre da un aire elegante y profesional a la identidad.",
+    "resumen": "Tarjetas blanca y negra con isotipo cobrizo."
+  },
+  "prod-13": {
+    "producto": "Diseño de Apps",
     "categoria": "tecnologia",
     "subtitulo1": "Hacemos Apps hermosas",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Interfaz de una aplicación móvil en tonos violetas, mostrada en un teléfono junto a una laptop. Presenta pantallas de inicio y navegación.",
     "subtitulo2": "Mejores que las de tu amigo",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-14":{
-		"producto": "Papeles sucios",
+    "desc2": "Escena de escritorio con celulares y computadora para ver la app en un contexto de uso real.",
+    "resumen": "App móvil violeta presentada en un teléfono."
+  },
+  "prod-14": {
+    "producto": "Papeles sucios",
     "categoria": "papeleria",
     "subtitulo1": "No sabía que escribir ya...",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Diseño web presentado en capas flotantes: cada plano muestra una sección distinta del sitio. Útil para explicar la estructura de una página.",
     "subtitulo2": "Estoy cansado, me quiero dormir",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	},
-	"prod-15":{
-		"producto": "Camisetas usadas",
+    "desc2": "Las pantallas apiladas en perspectiva muestran cabecera, contenido y pie sobre un fondo verde suave.",
+    "resumen": "Sitio web mostrado en capas apiladas."
+  },
+  "prod-15": {
+    "producto": "Camisetas usadas",
     "categoria": "ropa",
     "subtitulo1": "Sudadas, sucias, pero baratas!",
-    "desc1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "desc1": "Remera blanca con un diseño tipográfico en el pecho, usada por un modelo frente a una pared de cemento. Un mockup urbano para estampados.",
     "subtitulo2": "Diseños corrientes, pero baratos!",
-    "desc2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "resumen": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-	}
+    "desc2": "El fondo gris y la prenda blanca dejan que el estampado en letras grandes sea el centro de la imagen.",
+    "resumen": "Remera blanca con estampado tipográfico."
+  }
 }
