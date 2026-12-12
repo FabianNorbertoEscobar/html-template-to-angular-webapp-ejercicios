@@ -4,11 +4,11 @@ Ejercicio de migración de un template HTML5 de portafolio ([URKU / PIXEDEN v1.0
 
 🔗 **Demo:** https://fabiannorbertoescobar.github.io/html-template-to-angular-webapp-ejercicios/
 
-> **Estado actual:** Firebase dejó de responder, así que temporalmente los productos y el equipo se leen de JSON locales en `src/assets/data/` (copias de los exports en `src/assets/buckups/`). Para volver a Firebase, restaurar las URLs marcadas con `TEMPORAL` en `src/app/services/`.
+> **Estado actual:** los productos y el equipo se leen de JSON locales en `src/assets/data/`, sin backend externo.
 
 ## Historia y proceso del proyecto
 
-Este proyecto vale más por el recorrido que por el resultado: muestra cómo un template HTML estático se convierte en una web app Angular con datos en la nube, y cómo se la mantiene viva cuando el backend desaparece.
+Este proyecto vale más por el recorrido que por el resultado: muestra cómo un template HTML estático se convierte en una web app Angular con datos servidos por HTTP, y cómo se la mantiene viva cuando el backend desaparece.
 
 > **Nota sobre la fuente:** el historial original de git quedó como un único commit (`4943d06`, 17/02/2022, "dejando listo para prod"). Las etapas 1 a 6 están reconstruidas a partir del código, la estructura de carpetas y la versión de Angular CLI (13.2.3, de febrero de 2022). Las etapas 7 a 9 están documentadas con certeza, porque ocurrieron con commits propios.
 
@@ -40,23 +40,21 @@ Lo que antes estaba escrito a mano pasa a ser datos:
 - Las listas se pintan con `*ngFor` en lugar de duplicar bloques de HTML.
 - Se agrega un estado de carga (spinner "Cargando...") mientras llegan los datos.
 
-### Etapa 5 – Un backend en la nube con Firebase
+### Etapa 5 – Datos en JSON consumidos por HTTP
 
-Para que el contenido no dependiera del código, se creó una **Firebase Realtime Database** (`portafolio-hmtl-to-angular`) que se consume por su API REST con `HttpClient`, sin SDK:
+Para que el contenido no dependiera del código, los datos se organizaron en JSON que se consumen con `HttpClient`:
 
-| Nodo | Uso |
+| Archivo | Uso |
 | --- | --- |
-| `/productos_idx` | Índice liviano para la galería y la búsqueda |
-| `/productos/{id}` | Detalle completo de cada producto |
-| `/equipo` | Integrantes de la página About |
+| `productos_idx.json` | Índice liviano para la galería y la búsqueda |
+| `productos.json` | Detalle completo de cada producto, por id |
+| `equipo.json` | Integrantes de la página About |
 
 Separar el índice del detalle evita descargar todos los textos para dibujar la galería. `ProductosService` además guarda el listado en memoria para que la búsqueda no vuelva a pedirlo.
 
-Los datos se cargaron desde archivos JSON y quedaron exportados en `src/assets/buckups/`. Las fotos del equipo se alojaron en Firebase Storage.
-
 ### Etapa 6 – Detalle y búsqueda
 
-- **Detalle:** `item` lee el parámetro `:id` de la ruta, pide `/productos/{id}` y usa el id también para armar la ruta de las imágenes (`assets/productos/{id}/main.jpg`, `pic-1.jpg`, `pic-2.jpg`).
+- **Detalle:** `item` lee el parámetro `:id` de la ruta, toma la entrada correspondiente de `productos.json` y usa el id también para armar la ruta de las imágenes (`assets/productos/{id}/main.jpg`, `pic-1.jpg`, `pic-2.jpg`).
 - **Búsqueda:** el buscador del header navega a `/search/:termino`. El filtro corre en el cliente sobre el índice y compara título y categoría sin distinguir mayúsculas. Si el índice todavía no se cargó (por ejemplo, al entrar directo a la URL), primero lo pide y después filtra.
 
 ### Etapa 7 – Publicación en GitHub Pages (17/02/2022)
@@ -65,20 +63,17 @@ El commit `4943d06` ("dejando listo para prod") deja la app lista para publicar.
 
 ### Etapa 8 – Cuando el backend se cae (12/12/2026)
 
-Años después, la demo mostraba el header y el footer pero la galería se quedaba en "Cargando..." para siempre. El diagnóstico:
+Años después, la demo mostraba el header y el footer pero la galería se quedaba en "Cargando..." para siempre: lo local (`data-page.json`) cargaba bien, y fallaba todo lo que venía del backend remoto, que dejó de responder. Además, el código no manejaba errores: sin callback de error, `cargando` nunca pasaba a `false`.
 
-- Lo que cargaba bien era lo local (`data-page.json`), y lo que fallaba era todo lo que venía de Firebase. La causa más probable es que la base fue eliminada o que sus reglas de lectura vencieron, algo habitual en bases de prueba antiguas. (No se pudo comprobar directamente, porque no hubo acceso a la consola de Firebase.)
-- El código no manejaba errores: sin callback de error, `cargando` nunca pasaba a `false`.
+La solución fue **mockear el backend** con JSON locales:
 
-La solución fue **mockear el backend** con los exports que ya estaban en el repo:
-
-1. Se copiaron los datos a `src/assets/data/` (`productos_idx.json`, `productos.json`, `equipo.json`).
-2. Los servicios pasaron a leer esos archivos con `HttpClient`, que sigue siendo una llamada HTTP. Por eso el resto de la app no cambió.
-3. `getProducto(id)` ahora toma la entrada de `productos.json` con `map`, que replica el nodo `/productos/{id}`.
-4. `equipo.json` conserva el wrapper `{ "equipo": [...] }` del export, y el servicio lo desenvuelve.
+1. Los datos pasaron a `src/assets/data/` (`productos_idx.json`, `productos.json`, `equipo.json`).
+2. Los servicios leen esos archivos con `HttpClient`, por lo que el resto de la app no cambió.
+3. `getProducto(id)` toma la entrada de `productos.json` con `map`.
+4. `equipo.json` conserva el wrapper `{ "equipo": [...] }`, y el servicio lo desenvuelve.
 5. Se agregó manejo de error: si falla la carga, el spinner se apaga en lugar de quedar girando.
 6. Se corrigió un dato (`project-1.jpg` pasó a `project-1`, porque la plantilla ya agrega `.jpg`).
-7. Cada cambio está marcado con un comentario `TEMPORAL` junto a la URL original de Firebase, para poder revertirlo.
+7. Las fotos del equipo pasaron a `assets/img/team-N.jpg`.
 
 Además se regeneró `docs/` y se hizo push a `main`.
 
@@ -88,20 +83,10 @@ Además se regeneró `docs/` y se hizo push a `main`.
 - Se reescribieron los textos del About sin inventar clientes ni datos personales.
 - Se corrigió el botón del About, que apuntaba a `portfolio.html`, un archivo del template original que no existe en la app. Ahora es `routerLink="/home"`.
 
-### Cómo volver a un backend en la nube
-
-Cuando exista una base nueva (Firebase u otro servicio), el cambio es pequeño y no toca los componentes:
-
-1. Importar `src/assets/buckups/*.json` (o los `data/`) en la base nueva, respetando los nodos `productos_idx`, `productos` y `equipo`.
-2. Dejar reglas de lectura públicas para esos nodos.
-3. En `src/app/services/`, reemplazar las URLs marcadas con `TEMPORAL` por las de la base nueva, y quitar el `.equipo` del servicio de info si la base devuelve el arreglo directo.
-4. Para que la app resista otra caída, se puede mantener el JSON local como respaldo si la llamada falla.
-
 ### Pendientes y deuda conocida
 
-- Las fotos del equipo siguen apuntando a Firebase Storage y probablemente no cargan.
 - La página de detalle muestra un cliente, una web y una fecha de ejemplo ("Agency Design Studio", "12 August, 2015").
-- Hay dos exports de Firebase en `buckups/`, y el equipo de los exports tiene textos de ejemplo.
+- Los textos del equipo en `equipo.json` son de ejemplo.
 - Faltan tests: los `.spec.ts` son los generados por el CLI.
 - Angular 13 y Node 14/16 están desactualizados.
 
@@ -140,11 +125,11 @@ URKU-Portfolio-Template-.../    # template HTML original de referencia
 | Dato | Fuente |
 | --- | --- |
 | Info del sitio | `src/assets/data/data-page.json` |
-| Listado de productos | `src/assets/data/productos_idx.json` (antes Firebase `/productos_idx.json`) |
-| Detalle de producto | `src/assets/data/productos.json` (antes Firebase `/productos/{id}.json`) |
-| Equipo | `src/assets/data/equipo.json` (antes Firebase `/equipo.json`) |
+| Listado de productos | `src/assets/data/productos_idx.json` |
+| Detalle de producto | `src/assets/data/productos.json` |
+| Equipo | `src/assets/data/equipo.json` |
 
-Base Firebase original: `https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com`. Las imágenes de productos están en `src/assets/productos/`.
+Las imágenes de productos están en `src/assets/productos/`.
 
 ## Desarrollo
 
