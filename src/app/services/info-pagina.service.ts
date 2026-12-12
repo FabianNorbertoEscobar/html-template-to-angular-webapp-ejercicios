@@ -28,9 +28,11 @@ export class InfoPaginaService {
   }
 
   private cargarEquipo() {
-    this.http.get('https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com/equipo.json')
+    // TEMPORAL: datos locales mientras se restaura Firebase
+    // (https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com/equipo.json)
+    this.http.get('assets/data/equipo.json')
     .subscribe((data: any) => {
-      this.equipo = data;
+      this.equipo = data.equipo;
     });
   }
 }

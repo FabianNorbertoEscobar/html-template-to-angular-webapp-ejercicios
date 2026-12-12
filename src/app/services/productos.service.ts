@@ -1,5 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
+import { map } from 'rxjs/operators';
 import { Producto } from '../interfaces/producto';
 
 @Injectable({
@@ -20,18 +21,28 @@ export class ProductosService {
   private cargarProductos() {
 
     return new Promise<void>((resolve) => {
-      this.http.get('https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com/productos_idx.json')
-        .subscribe((data: any) => {
-          this.productos = data;
-          this.cargando = false;
-          resolve();
+      // TEMPORAL: datos locales mientras se restaura Firebase
+      // (https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com/productos_idx.json)
+      this.http.get('assets/data/productos_idx.json')
+        .subscribe({
+          next: (data: any) => {
+            this.productos = data;
+            this.cargando = false;
+            resolve();
+          },
+          error: () => {
+            this.cargando = false;
+            resolve();
+          }
         });
     });
 
   }
 
   getProducto(id: string) {
-    return this.http.get(`https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com/productos/${id}.json`);
+    // TEMPORAL: antes era .../productos/${id}.json en Firebase
+    return this.http.get<{ [id: string]: any }>('assets/data/productos.json')
+      .pipe(map(data => data[id]));
   }
 
   buscarProducto(termino: string) {
