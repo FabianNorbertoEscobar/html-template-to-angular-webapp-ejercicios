@@ -21,8 +21,6 @@ export class ProductosService {
   private cargarProductos() {
 
     return new Promise<void>((resolve) => {
-      // TEMPORAL: datos locales mientras se restaura Firebase
-      // (https://portafolio-hmtl-to-angular-default-rtdb.firebaseio.com/productos_idx.json)
       this.http.get('assets/data/productos_idx.json')
         .subscribe({
           next: (data: any) => {
@@ -40,7 +38,6 @@ export class ProductosService {
   }
 
   getProducto(id: string) {
-    // TEMPORAL: antes era .../productos/${id}.json en Firebase
     return this.http.get<{ [id: string]: any }>('assets/data/productos.json')
       .pipe(map(data => data[id]));
   }
