@@ -10,7 +10,7 @@ Ejercicio de migración de un template HTML5 de portafolio ([URKU / PIXEDEN v1.0
 
 Este proyecto vale más por el recorrido que por el resultado: muestra cómo un template HTML estático se convierte en una web app Angular con datos servidos por HTTP desde JSON locales.
 
-> **Nota sobre la fuente:** el historial original de git quedó como un único commit (`4943d06`, 17/02/2022, "dejando listo para prod"). Las etapas 1 a 6 están reconstruidas a partir del código, la estructura de carpetas y la versión de Angular CLI (13.2.3, de febrero de 2022). Las etapas 7 a 9 están documentadas con certeza, porque ocurrieron con commits propios.
+> **Nota sobre la fuente:** el historial original de git quedó como un único commit (`4943d06`, 17/02/2022, "dejando listo para prod"). Las etapas 1 a 6 están reconstruidas a partir del código, la estructura de carpetas y la versión de Angular CLI (13.2.3, de febrero de 2022). Las etapas 7 y 8 están documentadas con certeza, porque ocurrieron con commits propios.
 
 ### Etapa 1 – El punto de partida: un template HTML5
 
@@ -61,34 +61,11 @@ Separar el índice del detalle evita descargar todos los textos para dibujar la 
 
 El commit `4943d06` ("dejando listo para prod") deja la app lista para publicar. La build de producción se genera en `docs/` y GitHub Pages sirve esa carpeta desde `main`. Como el router usa hash y los recursos son relativos, no hace falta tocar nada del servidor. El comando está en la sección [Deploy](#deploy-github-pages).
 
-### Etapa 8 – Datos 100 % locales (12/12/2026)
-
-Años después, la galería se quedaba en "Cargando..." para siempre. Además, el código no manejaba errores: sin callback de error, `cargando` nunca pasaba a `false`.
-
-La solución fue servir todos los datos desde JSON locales:
-
-1. Los datos pasaron a `src/assets/data/` (`productos_idx.json`, `productos.json`, `equipo.json`).
-2. Los servicios leen esos archivos con `HttpClient`, por lo que el resto de la app no cambió.
-3. `getProducto(id)` toma la entrada de `productos.json` con `map`.
-4. `equipo.json` conserva el wrapper `{ "equipo": [...] }`, y el servicio lo desenvuelve.
-5. Se agregó manejo de error: si falla la carga, el spinner se apaga en lugar de quedar girando.
-6. Se corrigió un dato (`project-1.jpg` pasó a `project-1`, porque la plantilla ya agrega `.jpg`).
-7. Las fotos del equipo pasaron a `assets/img/team-N.jpg`.
-
-Además se regeneró `docs/` y se hizo push a `main`.
-
-### Etapa 9 – Contenido real en vez de Lorem ipsum (12/12/2026)
+### Etapa 8 – Contenido real en vez de Lorem ipsum
 
 - Se revisaron las 15 imágenes de producto: son mockups de diseño (papelería, packaging, ropa, accesorios, apps y web). Con eso, y con los títulos, se reescribieron `desc1`, `desc2` y `resumen` de cada producto, conservando los subtítulos originales.
 - Se reescribieron los textos del About sin inventar clientes ni datos personales.
 - Se corrigió el botón del About, que apuntaba a `portfolio.html`, un archivo del template original que no existe en la app. Ahora es `routerLink="/home"`.
-
-### Pendientes y deuda conocida
-
-- La página de detalle muestra un cliente, una web y una fecha de ejemplo ("Agency Design Studio", "12 August, 2015").
-- Los textos del equipo en `equipo.json` son de ejemplo.
-- Faltan tests: los `.spec.ts` son los generados por el CLI.
-- Angular 13 y Node 14/16 están desactualizados.
 
 ## Funcionalidades
 
