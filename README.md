@@ -4,11 +4,11 @@ Ejercicio de migración de un template HTML5 de portafolio ([URKU / PIXEDEN v1.0
 
 🔗 **Demo:** https://fabiannorbertoescobar.github.io/html-template-to-angular-webapp-ejercicios/
 
-> **Estado actual:** los productos y el equipo se leen de JSON locales en `src/assets/data/`, sin backend externo.
+> **Estado actual:** los productos y el equipo se leen de JSON locales en `src/assets/data/`.
 
 ## Historia y proceso del proyecto
 
-Este proyecto vale más por el recorrido que por el resultado: muestra cómo un template HTML estático se convierte en una web app Angular con datos servidos por HTTP, y cómo se la mantiene viva cuando el backend desaparece.
+Este proyecto vale más por el recorrido que por el resultado: muestra cómo un template HTML estático se convierte en una web app Angular con datos servidos por HTTP desde JSON locales.
 
 > **Nota sobre la fuente:** el historial original de git quedó como un único commit (`4943d06`, 17/02/2022, "dejando listo para prod"). Las etapas 1 a 6 están reconstruidas a partir del código, la estructura de carpetas y la versión de Angular CLI (13.2.3, de febrero de 2022). Las etapas 7 a 9 están documentadas con certeza, porque ocurrieron con commits propios.
 
@@ -61,11 +61,11 @@ Separar el índice del detalle evita descargar todos los textos para dibujar la 
 
 El commit `4943d06` ("dejando listo para prod") deja la app lista para publicar. La build de producción se genera en `docs/` y GitHub Pages sirve esa carpeta desde `main`. Como el router usa hash y los recursos son relativos, no hace falta tocar nada del servidor. El comando está en la sección [Deploy](#deploy-github-pages).
 
-### Etapa 8 – Cuando el backend se cae (12/12/2026)
+### Etapa 8 – Datos 100 % locales (12/12/2026)
 
-Años después, la demo mostraba el header y el footer pero la galería se quedaba en "Cargando..." para siempre: lo local (`data-page.json`) cargaba bien, y fallaba todo lo que venía del backend remoto, que dejó de responder. Además, el código no manejaba errores: sin callback de error, `cargando` nunca pasaba a `false`.
+Años después, la galería se quedaba en "Cargando..." para siempre. Además, el código no manejaba errores: sin callback de error, `cargando` nunca pasaba a `false`.
 
-La solución fue **mockear el backend** con JSON locales:
+La solución fue servir todos los datos desde JSON locales:
 
 1. Los datos pasaron a `src/assets/data/` (`productos_idx.json`, `productos.json`, `equipo.json`).
 2. Los servicios leen esos archivos con `HttpClient`, por lo que el resto de la app no cambió.
